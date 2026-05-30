@@ -7,9 +7,9 @@ import java.util.List;
 
 public interface HologramAPI {
 
-    HologramHandle createHologram(String name, Location location, List<String> lines);
+    void createHologram(String name, Location location, List<String> lines);
 
-    HologramHandle createHologram(String name, Location location, String... lines);
+    void createHologram(String name, Location location, String... lines);
 
     boolean deleteHologram(String name);
 
@@ -20,4 +20,6 @@ public interface HologramAPI {
     boolean exists(String name);
 
     Collection<HologramHandle> getHolograms();
+
+    void reload();
 }

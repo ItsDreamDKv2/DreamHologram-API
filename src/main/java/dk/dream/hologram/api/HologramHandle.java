@@ -16,11 +16,13 @@ public interface HologramHandle {
 
     void setLine(int index, String line);
 
-    void addLine(String line);
+    boolean addLine(String line);
 
     void removeLine(int index);
 
     void delete();
 
     void save();
+
+    int MAX_LINES = 14;
 }
